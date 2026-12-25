@@ -1,0 +1,774 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "date": "2026-12-25",
+ "repeats": 3,
+ "answers": [
+  {
+   "id": "AI-01",
+   "run": 1,
+   "answer": {
+    "dueTime": "15:00",
+    "priority": "important",
+    "title": "اجتماع مع المدير"
+   }
+  },
+  {
+   "id": "AI-02",
+   "run": 1,
+   "answer": {
+    "dueTime": "09:00",
+    "priority": "important",
+    "title": "موعد الطبيب"
+   }
+  },
+  {
+   "id": "AI-03",
+   "run": 1,
+   "answer": {
+    "priority": "important",
+    "title": "مكالمة مع العميل",
+    "dueTime": "20:00"
+   }
+  },
+  {
+   "id": "AI-04",
+   "run": 1,
+   "answer": {
+    "priority": "urgent",
+    "title": "إرسال التقرير"
+   }
+  },
+  {
+   "id": "AI-05",
+   "run": 1,
+   "answer": {
+    "priority": "later",
+    "title": "شراء هدية"
+   }
+  },
+  {
+   "id": "AI-06",
+   "run": 1,
+   "answer": {
+    "priority": "important",
+    "title": "مراجعة العقد",
+    "dueTime": "14:30"
+   }
+  },
+  {
+   "id": "AI-07",
+   "run": 1,
+   "answer": {
+    "dueTime": "15:45",
+    "priority": "important",
+    "title": "تسليم المشروع"
+   }
+  },
+  {
+   "id": "AI-08",
+   "run": 1,
+   "answer": {
+    "dueTime": "11:15",
+    "priority": "important",
+    "title": "اتصال بالبنك"
+   }
+  },
+  {
+   "id": "AI-09",
+   "run": 1,
+   "answer": {
+    "dueTime": "15:00",
+    "title": "دكتور أسنان",
+    "priority": "important"
+   }
+  },
+  {
+   "id": "AI-10",
+   "run": 1,
+   "answer": {
+    "dueTime": "14:30",
+    "title": "أحكي مع سوسن",
+    "priority": "important"
+   }
+  },
+  {
+   "id": "AI-11",
+   "run": 1,
+   "answer": {
+    "dueTime": "16:45",
+    "title": "أروح عالسوق",
+    "priority": "important"
+   }
+  },
+  {
+   "id": "AI-12",
+   "run": 1,
+   "answer": {
+    "dueTime": "16:20",
+    "title": "اجتماع الفريق",
+    "priority": "important"
+   }
+  },
+  {
+   "id": "AI-13",
+   "run": 1,
+   "answer": {
+    "priority": "important",
+    "dueTime": "13:30",
+    "title": "أجيب الولاد من المدرسة"
+   }
+  },
+  {
+   "id": "AI-14",
+   "run": 1,
+   "answer": {
+    "dueTime": "16:40",
+    "title": "إبعت الإيميل",
+    "priority": "important"
+   }
+  },
+  {
+   "id": "AI-15",
+   "run": 1,
+   "answer": {
+    "title": "مقابلة",
+    "dueTime": "09:45",
+    "priority": "important"
+   }
+  },
+  {
+   "id": "AI-16",
+   "run": 1,
+   "answer": {
+    "title": "أكلم خالتي",
+    "priority": "important",
+    "dueTime": "21:00"
+   }
+  },
+  {
+   "id": "AI-17",
+   "run": 1,
+   "answer": {
+    "title": "باص الرحلة",
+    "priority": "important",
+    "dueTime": "06:30"
+   }
+  },
+  {
+   "id": "AI-18",
+   "run": 1,
+   "answer": {
+    "priority": "later",
+    "title": "عند دار سيدي",
+    "dueTime": "14:00"
+   }
+  },
+  {
+   "id": "AI-19",
+   "run": 1,
+   "answer": {
+    "dueTime": "19:25",
+    "priority": "important",
+    "title": "آخد الدوا"
+   }
+  },
+  {
+   "id": "AI-20",
+   "run": 1,
+   "answer": {
+    "priority": "important",
+    "title": "أصحى أدرس",
+    "dueTime": "04:00"
+   }
+  },
+  {
+   "id": "AI-21",
+   "run": 1,
+   "answer": {
+    "priority": "urgent",
+    "title": "دفع فاتورة الكهربا"
+   }
+  },
+  {
+   "id": "AI-22",
+   "run": 1,
+   "answer": {
+    "title": "الرد على الزبون",
+    "priority": "urgent"
+   }
+  },
+  {
+   "id": "AI-23",
+   "run": 1,
+   "answer": {
+    "priority": "later",
+    "title": "موضوع السيارة"
+   }
+  },
+  {
+   "id": "AI-24",
+   "run": 1,
+   "answer": {
+    "title": "أشتري خبز",
+    "priority": "later"
+   }
+  },
+  {
+   "id": "AI-25",
+   "run": 1,
+   "answer": {
+    "title": "ترتيب الخزانة",
+    "priority": "important"
+   }
+  },
+  {
+   "id": "AI-26",
+   "run": 1,
+   "answer": {
+    "priority": "later",
+    "title": "أصلح الحنفية"
+   }
+  },
+  {
+   "id": "AI-27",
+   "run": 1,
+   "answer": {
+    "priority": "later",
+    "title": "أغسل السيارة"
+   }
+  },
+  {
+   "id": "AI-28",
+   "run": 1,
+   "answer": {
+    "title": "أبعت الهوية لسوسن",
+    "priority": "urgent"
+   }
+  },
+  {
+   "id": "AI-29",
+   "run": 1,
+   "answer": {
+    "priority": "important",
+    "title": "أشتري 3 كيلو بندورة"
+   }
+  },
+  {
+   "id": "AI-30",
+   "run": 1,
+   "answer": {
+    "priority": "important",
+    "title": "دفع 50 شيكل لأبو أحمد"
+   }
+  },
+  {
+   "id": "AI-31",
+   "run": 1,
+   "answer": {
+    "title": "أقرأ صفحة 12 من كتاب العلوم",
+    "priority": "important"
+   }
+  },
+  {
+   "id": "AI-32",
+   "run": 1,
+   "answer": {
+    "title": "أجيب 5 دفاتر للمدرسة",
+    "priority": "important"
+   }
+  },
+  {
+   "id": "AI-33",
+   "run": 1,
+   "answer": {
+    "title": "أحكي مع خمسة من الفريق",
+    "priority": "important"
+   }
+  },
+  {
+   "id": "AI-34",
+   "run": 1,
+   "answer": {
+    "priority": "important",
+    "title": "حجز طاولة ل 8 أشخاص"
+   }
+  },
+  {
+   "id": "AI-35",
+   "run": 1,
+   "answer": {
+    "priority": "important",
+    "dueTime": "16:00",
+    "title": "meeting مع الـ team"
+   }
+  },
+  {
+   "id": "AI-36",
+   "run": 1,
+   "answer": {
+    "priority": "urgent",
+    "title": "أعمل review للكود"
+   }
+  },
+  {
+   "id": "AI-37",
+   "run": 1,
+   "answer": {
+    "dueTime": "10:00",
+    "title": "call مع العميل",
+    "priority": "important"
+   }
+  },
+  {
+   "id": "AI-38",
+   "run": 1,
+   "answer": {
+    "priority": "important",
+    "title": "أبعت الـ report",
+    "dueTime": "17:30"
+   }
+  },
+  {
+   "id": "AI-01",
+   "run": 2,
+   "answer": {
+    "title": "اجتماع مع المدير",
+    "priority": "important",
+    "dueTime": "15:00"
+   }
+  },
+  {
+   "id": "AI-02",
+   "run": 2,
+   "answer": {
+    "priority": "important",
+    "title": "موعد الطبيب",
+    "dueTime": "09:00"
+   }
+  },
+  {
+   "id": "AI-03",
+   "run": 2,
+   "answer": {
+    "title": "مكالمة مع العميل",
+    "dueTime": "20:00",
+    "priority": "important"
+   }
+  },
+  {
+   "id": "AI-04",
+   "run": 2,
+   "answer": {
+    "title": "إرسال التقرير",
+    "priority": "urgent"
+   }
+  },
+  {
+   "id": "AI-05",
+   "run": 2,
+   "answer": {
+    "priority": "later",
+    "title": "شراء هدية"
+   }
+  },
+  {
+   "id": "AI-06",
+   "run": 2,
+   "answer": {
+    "dueTime": "14:30",
+    "title": "مراجعة العقد",
+    "priority": "important"
+   }
+  },
+  {
+   "id": "AI-07",
+   "run": 2,
+   "answer": {
+    "title": "تسليم المشروع",
+    "priority": "important",
+    "dueTime": "15:45"
+   }
+  },
+  {
+   "id": "AI-08",
+   "run": 2,
+   "answer": {
+    "priority": "important",
+    "title": "اتصال بالبنك",
+    "dueTime": "11:15"
+   }
+  },
+  {
+   "id": "AI-09",
+   "run": 2,
+   "answer": {
+    "dueTime": "15:00",
+    "title": "دكتور أسنان",
+    "priority": "important"
+   }
+  },
+  {
+   "id": "AI-10",
+   "run": 2,
+   "answer": {
+    "dueTime": "14:30",
+    "priority": "important",
+    "title": "أحكي مع سوسن"
+   }
+  },
+  {
+   "id": "AI-11",
+   "run": 2,
+   "answer": {
+    "dueTime": "16:45",
+    "priority": "important",
+    "title": "أروح عالسوق"
+   }
+  },
+  {
+   "id": "AI-12",
+   "run": 2,
+   "error": "HTTP 429"
+  },
+  {
+   "id": "AI-13",
+   "run": 2,
+   "answer": {
+    "priority": "important",
+    "dueTime": "13:30",
+    "title": "أجيب الولاد من المدرسة"
+   }
+  },
+  {
+   "id": "AI-14",
+   "run": 2,
+   "answer": {
+    "title": "أبعت الإيميل",
+    "dueTime": "16:40",
+    "priority": "important"
+   }
+  },
+  {
+   "id": "AI-15",
+   "run": 2,
+   "answer": {
+    "title": "مقابلة",
+    "dueTime": "09:45",
+    "priority": "important"
+   }
+  },
+  {
+   "id": "AI-16",
+   "run": 2,
+   "answer": {
+    "title": "أكلم خالتي",
+    "dueTime": "21:00",
+    "priority": "important"
+   }
+  },
+  {
+   "id": "AI-17",
+   "run": 2,
+   "answer": {
+    "title": "باص الرحلة",
+    "dueTime": "06:30",
+    "priority": "important"
+   }
+  },
+  {
+   "id": "AI-18",
+   "run": 2,
+   "answer": {
+    "priority": "later",
+    "title": "دار سيدي",
+    "dueTime": "14:00"
+   }
+  },
+  {
+   "id": "AI-19",
+   "run": 2,
+   "answer": {
+    "dueTime": "19:25",
+    "priority": "important",
+    "title": "آخد الدوا"
+   }
+  },
+  {
+   "id": "AI-20",
+   "run": 2,
+   "answer": {
+    "priority": "important",
+    "dueTime": "04:00",
+    "title": "أصحى أدرس"
+   }
+  },
+  {
+   "id": "AI-21",
+   "run": 2,
+   "answer": {
+    "priority": "urgent",
+    "title": "أدفع فاتورة الكهربا"
+   }
+  },
+  {
+   "id": "AI-22",
+   "run": 2,
+   "answer": {
+    "priority": "urgent",
+    "title": "الرد على الزبون"
+   }
+  },
+  {
+   "id": "AI-23",
+   "run": 2,
+   "answer": {
+    "title": "موضوع السيارة",
+    "priority": "later"
+   }
+  },
+  {
+   "id": "AI-24",
+   "run": 2,
+   "answer": {
+    "priority": "later",
+    "title": "أشتري خبز"
+   }
+  },
+  {
+   "id": "AI-25",
+   "run": 2,
+   "answer": {
+    "title": "ترتيب الخزانة",
+    "priority": "important"
+   }
+  },
+  {
+   "id": "AI-26",
+   "run": 2,
+   "answer": {
+    "title": "أصلح الحنفية",
+    "priority": "later"
+   }
+  },
+  {
+   "id": "AI-27",
+   "run": 2,
+   "answer": {
+    "title": "أغسل السيارة",
+    "priority": "later"
+   }
+  },
+  {
+   "id": "AI-28",
+   "run": 2,
+   "answer": {
+    "priority": "urgent",
+    "title": "أبعت الهوية لسوسن"
+   }
+  },
+  {
+   "id": "AI-29",
+   "run": 2,
+   "answer": {
+    "priority": "important",
+    "title": "أشتري 3 كيلو بندورة"
+   }
+  },
+  {
+   "id": "AI-30",
+   "run": 2,
+   "answer": {
+    "title": "أدفع 50 شيكل لأبو أحمد",
+    "priority": "important"
+   }
+  },
+  {
+   "id": "AI-31",
+   "run": 2,
+   "answer": {
+    "title": "أقرأ صفحة 12 من كتاب العلوم",
+    "priority": "important"
+   }
+  },
+  {
+   "id": "AI-32",
+   "run": 2
+  },
+  {
+   "id": "AI-33",
+   "run": 2
+  },
+  {
+   "id": "AI-34",
+   "run": 2
+  },
+  {
+   "id": "AI-35",
+   "run": 2
+  },
+  {
+   "id": "AI-36",
+   "run": 2
+  },
+  {
+   "id": "AI-37",
+   "run": 2
+  },
+  {
+   "id": "AI-38",
+   "run": 2
+  },
+  {
+   "id": "AI-01",
+   "run": 3
+  },
+  {
+   "id": "AI-02",
+   "run": 3
+  },
+  {
+   "id": "AI-03",
+   "run": 3
+  },
+  {
+   "id": "AI-04",
+   "run": 3
+  },
+  {
+   "id": "AI-05",
+   "run": 3
+  },
+  {
+   "id": "AI-06",
+   "run": 3
+  },
+  {
+   "id": "AI-07",
+   "run": 3
+  },
+  {
+   "id": "AI-08",
+   "run": 3
+  },
+  {
+   "id": "AI-09",
+   "run": 3
+  },
+  {
+   "id": "AI-10",
+   "run": 3
+  },
+  {
+   "id": "AI-11",
+   "run": 3
+  },
+  {
+   "id": "AI-12",
+   "run": 3
+  },
+  {
+   "id": "AI-13",
+   "run": 3
+  },
+  {
+   "id": "AI-14",
+   "run": 3
+  },
+  {
+   "id": "AI-15",
+   "run": 3
+  },
+  {
+   "id": "AI-16",
+   "run": 3
+  },
+  {
+   "id": "AI-17",
+   "run": 3
+  },
+  {
+   "id": "AI-18",
+   "run": 3
+  },
+  {
+   "id": "AI-19",
+   "run": 3
+  },
+  {
+   "id": "AI-20",
+   "run": 3
+  },
+  {
+   "id": "AI-21",
+   "run": 3
+  },
+  {
+   "id": "AI-22",
+   "run": 3
+  },
+  {
+   "id": "AI-23",
+   "run": 3
+  },
+  {
+   "id": "AI-24",
+   "run": 3
+  },
+  {
+   "id": "AI-25",
+   "run": 3
+  },
+  {
+   "id": "AI-26",
+   "run": 3
+  },
+  {
+   "id": "AI-27",
+   "run": 3
+  },
+  {
+   "id": "AI-28",
+   "run": 3
+  },
+  {
+   "id": "AI-29",
+   "run": 3
+  },
+  {
+   "id": "AI-30",
+   "run": 3
+  },
+  {
+   "id": "AI-31",
+   "run": 3
+  },
+  {
+   "id": "AI-32",
+   "run": 3
+  },
+  {
+   "id": "AI-33",
+   "run": 3
+  },
+  {
+   "id": "AI-34",
+   "run": 3
+  },
+  {
+   "id": "AI-35",
+   "run": 3
+  },
+  {
+   "id": "AI-36",
+   "run": 3
+  },
+  {
+   "id": "AI-37",
+   "run": 3
+  },
+  {
+   "id": "AI-38",
+   "run": 3
+  }
+ ]
+}
