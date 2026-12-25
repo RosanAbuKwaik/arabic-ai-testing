@@ -1,0 +1,13 @@
+{
+  "name": "arabic-ai-testing",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Does the AI in an Arabic task app understand Palestinian dialect?",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "test": "node --test",
+    "ask": "node src/ask.mjs",
+    "report": "node src/report.mjs"
+  }
+}
