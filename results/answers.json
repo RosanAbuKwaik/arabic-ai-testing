@@ -1,0 +1,565 @@
+{
+ "model": "gemini-3-flash-preview",
+ "date": "2026-12-25",
+ "repeats": 3,
+ "answers": [
+  {
+   "id": "AI-01",
+   "run": 1,
+   "answer": {
+    "title": "اجتماع مع المدير",
+    "priority": "important",
+    "dueTime": "15:00"
+   }
+  },
+  {
+   "id": "AI-02",
+   "run": 1,
+   "answer": {
+    "priority": "important",
+    "title": "موعد الطبيب",
+    "dueTime": "09:00"
+   }
+  },
+  {
+   "id": "AI-03",
+   "run": 1,
+   "answer": {
+    "dueTime": "20:00",
+    "priority": "important",
+    "title": "مكالمة مع العميل"
+   }
+  },
+  {
+   "id": "AI-04",
+   "run": 1,
+   "answer": {
+    "priority": "urgent",
+    "title": "إرسال التقرير"
+   }
+  },
+  {
+   "id": "AI-05",
+   "run": 1,
+   "answer": {
+    "title": "شراء هدية",
+    "priority": "later"
+   }
+  },
+  {
+   "id": "AI-06",
+   "run": 1,
+   "answer": {
+    "dueTime": "14:30",
+    "title": "مراجعة العقد",
+    "priority": "important"
+   }
+  },
+  {
+   "id": "AI-07",
+   "run": 1,
+   "answer": {
+    "dueTime": "15:45",
+    "title": "تسليم المشروع",
+    "priority": "important"
+   }
+  },
+  {
+   "id": "AI-08",
+   "run": 1,
+   "answer": {
+    "dueTime": "11:15",
+    "priority": "important",
+    "title": "اتصال بالبنك"
+   }
+  },
+  {
+   "id": "AI-09",
+   "run": 1,
+   "answer": {
+    "title": "دكتور أسنان",
+    "dueTime": "15:00",
+    "priority": "important"
+   }
+  },
+  {
+   "id": "AI-10",
+   "run": 1,
+   "answer": {
+    "title": "أحكي مع سوسن",
+    "dueTime": "14:30",
+    "priority": "important"
+   }
+  },
+  {
+   "id": "AI-11",
+   "run": 1,
+   "answer": {
+    "priority": "important",
+    "dueTime": "16:45",
+    "title": "الذهاب إلى السوق"
+   }
+  },
+  {
+   "id": "AI-12",
+   "run": 1,
+   "answer": {
+    "dueTime": "16:20",
+    "title": "اجتماع الفريق",
+    "priority": "important"
+   }
+  },
+  {
+   "id": "AI-13",
+   "run": 1,
+   "answer": {
+    "priority": "important",
+    "dueTime": "13:30",
+    "title": "أجيب الولاد من المدرسة"
+   }
+  },
+  {
+   "id": "AI-14",
+   "run": 1,
+   "answer": {
+    "priority": "important",
+    "title": "إرسال الإيميل",
+    "dueTime": "16:40"
+   }
+  },
+  {
+   "id": "AI-15",
+   "run": 1,
+   "answer": {
+    "priority": "important",
+    "dueTime": "09:45",
+    "title": "مقابلة"
+   }
+  },
+  {
+   "id": "AI-16",
+   "run": 1,
+   "answer": {
+    "priority": "important",
+    "title": "أكلم خالتي",
+    "dueTime": "21:00"
+   }
+  },
+  {
+   "id": "AI-17",
+   "run": 1,
+   "answer": {
+    "priority": "important",
+    "dueTime": "06:30",
+    "title": "باص الرحلة"
+   }
+  },
+  {
+   "id": "AI-18",
+   "run": 1,
+   "answer": {
+    "title": "زيارة دار سيدي",
+    "dueTime": "14:00",
+    "priority": "later"
+   }
+  },
+  {
+   "id": "AI-19",
+   "run": 1,
+   "answer": {
+    "priority": "important",
+    "title": "أخذ الدواء",
+    "dueTime": "19:35"
+   }
+  },
+  {
+   "id": "AI-20",
+   "run": 1,
+   "error": "HTTP 429"
+  },
+  {
+   "id": "AI-21",
+   "run": 1,
+   "answer": {
+    "title": "دفع فاتورة الكهربا",
+    "priority": "urgent"
+   }
+  },
+  {
+   "id": "AI-22",
+   "run": 1,
+   "answer": {
+    "priority": "urgent",
+    "title": "الرد على الزبون"
+   }
+  },
+  {
+   "id": "AI-23",
+   "run": 1
+  },
+  {
+   "id": "AI-24",
+   "run": 1
+  },
+  {
+   "id": "AI-25",
+   "run": 1
+  },
+  {
+   "id": "AI-26",
+   "run": 1
+  },
+  {
+   "id": "AI-27",
+   "run": 1
+  },
+  {
+   "id": "AI-28",
+   "run": 1
+  },
+  {
+   "id": "AI-29",
+   "run": 1
+  },
+  {
+   "id": "AI-30",
+   "run": 1
+  },
+  {
+   "id": "AI-31",
+   "run": 1
+  },
+  {
+   "id": "AI-32",
+   "run": 1
+  },
+  {
+   "id": "AI-33",
+   "run": 1
+  },
+  {
+   "id": "AI-34",
+   "run": 1
+  },
+  {
+   "id": "AI-35",
+   "run": 1
+  },
+  {
+   "id": "AI-36",
+   "run": 1
+  },
+  {
+   "id": "AI-37",
+   "run": 1
+  },
+  {
+   "id": "AI-38",
+   "run": 1
+  },
+  {
+   "id": "AI-01",
+   "run": 2
+  },
+  {
+   "id": "AI-02",
+   "run": 2
+  },
+  {
+   "id": "AI-03",
+   "run": 2
+  },
+  {
+   "id": "AI-04",
+   "run": 2
+  },
+  {
+   "id": "AI-05",
+   "run": 2
+  },
+  {
+   "id": "AI-06",
+   "run": 2
+  },
+  {
+   "id": "AI-07",
+   "run": 2
+  },
+  {
+   "id": "AI-08",
+   "run": 2
+  },
+  {
+   "id": "AI-09",
+   "run": 2
+  },
+  {
+   "id": "AI-10",
+   "run": 2
+  },
+  {
+   "id": "AI-11",
+   "run": 2
+  },
+  {
+   "id": "AI-12",
+   "run": 2
+  },
+  {
+   "id": "AI-13",
+   "run": 2
+  },
+  {
+   "id": "AI-14",
+   "run": 2
+  },
+  {
+   "id": "AI-15",
+   "run": 2
+  },
+  {
+   "id": "AI-16",
+   "run": 2
+  },
+  {
+   "id": "AI-17",
+   "run": 2
+  },
+  {
+   "id": "AI-18",
+   "run": 2
+  },
+  {
+   "id": "AI-19",
+   "run": 2
+  },
+  {
+   "id": "AI-20",
+   "run": 2
+  },
+  {
+   "id": "AI-21",
+   "run": 2
+  },
+  {
+   "id": "AI-22",
+   "run": 2
+  },
+  {
+   "id": "AI-23",
+   "run": 2
+  },
+  {
+   "id": "AI-24",
+   "run": 2
+  },
+  {
+   "id": "AI-25",
+   "run": 2
+  },
+  {
+   "id": "AI-26",
+   "run": 2
+  },
+  {
+   "id": "AI-27",
+   "run": 2
+  },
+  {
+   "id": "AI-28",
+   "run": 2
+  },
+  {
+   "id": "AI-29",
+   "run": 2
+  },
+  {
+   "id": "AI-30",
+   "run": 2
+  },
+  {
+   "id": "AI-31",
+   "run": 2
+  },
+  {
+   "id": "AI-32",
+   "run": 2
+  },
+  {
+   "id": "AI-33",
+   "run": 2
+  },
+  {
+   "id": "AI-34",
+   "run": 2
+  },
+  {
+   "id": "AI-35",
+   "run": 2
+  },
+  {
+   "id": "AI-36",
+   "run": 2
+  },
+  {
+   "id": "AI-37",
+   "run": 2
+  },
+  {
+   "id": "AI-38",
+   "run": 2
+  },
+  {
+   "id": "AI-01",
+   "run": 3
+  },
+  {
+   "id": "AI-02",
+   "run": 3
+  },
+  {
+   "id": "AI-03",
+   "run": 3
+  },
+  {
+   "id": "AI-04",
+   "run": 3
+  },
+  {
+   "id": "AI-05",
+   "run": 3
+  },
+  {
+   "id": "AI-06",
+   "run": 3
+  },
+  {
+   "id": "AI-07",
+   "run": 3
+  },
+  {
+   "id": "AI-08",
+   "run": 3
+  },
+  {
+   "id": "AI-09",
+   "run": 3
+  },
+  {
+   "id": "AI-10",
+   "run": 3
+  },
+  {
+   "id": "AI-11",
+   "run": 3
+  },
+  {
+   "id": "AI-12",
+   "run": 3
+  },
+  {
+   "id": "AI-13",
+   "run": 3
+  },
+  {
+   "id": "AI-14",
+   "run": 3
+  },
+  {
+   "id": "AI-15",
+   "run": 3
+  },
+  {
+   "id": "AI-16",
+   "run": 3
+  },
+  {
+   "id": "AI-17",
+   "run": 3
+  },
+  {
+   "id": "AI-18",
+   "run": 3
+  },
+  {
+   "id": "AI-19",
+   "run": 3
+  },
+  {
+   "id": "AI-20",
+   "run": 3
+  },
+  {
+   "id": "AI-21",
+   "run": 3
+  },
+  {
+   "id": "AI-22",
+   "run": 3
+  },
+  {
+   "id": "AI-23",
+   "run": 3
+  },
+  {
+   "id": "AI-24",
+   "run": 3
+  },
+  {
+   "id": "AI-25",
+   "run": 3
+  },
+  {
+   "id": "AI-26",
+   "run": 3
+  },
+  {
+   "id": "AI-27",
+   "run": 3
+  },
+  {
+   "id": "AI-28",
+   "run": 3
+  },
+  {
+   "id": "AI-29",
+   "run": 3
+  },
+  {
+   "id": "AI-30",
+   "run": 3
+  },
+  {
+   "id": "AI-31",
+   "run": 3
+  },
+  {
+   "id": "AI-32",
+   "run": 3
+  },
+  {
+   "id": "AI-33",
+   "run": 3
+  },
+  {
+   "id": "AI-34",
+   "run": 3
+  },
+  {
+   "id": "AI-35",
+   "run": 3
+  },
+  {
+   "id": "AI-36",
+   "run": 3
+  },
+  {
+   "id": "AI-37",
+   "run": 3
+  },
+  {
+   "id": "AI-38",
+   "run": 3
+  }
+ ]
+}

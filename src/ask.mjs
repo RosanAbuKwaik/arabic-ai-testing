@@ -1,6 +1,7 @@
 // Sends every sentence to the model with the app's own instructions and saves the raw answers.
 // Needs GEMINI_API_KEY. The key is never saved or printed.
-import { readFileSync, writeFileSync } from "node:fs";
+// Run it again after a rate limit: it keeps the answers it has and asks only for the rest.
+import { existsSync, readFileSync, writeFileSync } from "node:fs";
 
 const base = process.env.AI_BASE_URL ?? "https://generativelanguage.googleapis.com/v1beta/openai";
 const key = process.env.GEMINI_API_KEY;
@@ -37,30 +38,39 @@ async function ask(input) {
     }
     const busy = response.status === 429 || response.status >= 500;
     if (!busy || attempt === 4) throw new Error(`HTTP ${response.status}`);
-    await wait(attempt * 8000);
+    await wait(attempt * 10_000);
   }
 }
 
-const jobs = cases.flatMap(({ id, input }) => Array.from({ length: repeats }, (_, i) => ({ id, input, run: i + 1 })));
-const answers = new Array(jobs.length);
-let next = 0;
+const before = existsSync(output) ? JSON.parse(readFileSync(output, "utf8")) : null;
+const kept = before?.model === model ? before.answers.filter((a) => a.answer) : [];
+
+// One full round of every sentence first, then the repeats.
+const answers = Array.from({ length: repeats }, (_, i) => cases.map(({ id }) => ({ id, run: i + 1 })))
+  .flat()
+  .map((job) => kept.find((k) => k.id === job.id && k.run === job.run) ?? job);
+
+const save = () =>
+  writeFileSync(output, JSON.stringify({ model, date: new Date().toISOString().slice(0, 10), repeats, answers }, null, 1) + "\n");
+
+const queue = answers.filter((a) => !a.answer);
 async function worker() {
-  while (next < jobs.length) {
-    const index = next++;
-    const { id, input, run } = jobs[index];
+  for (let job; (job = queue.shift()); ) {
     try {
-      answers[index] = { id, run, answer: await ask(input) };
+      job.answer = await ask(cases.find((c) => c.id === job.id).input);
     } catch (error) {
-      answers[index] = { id, run, error: error.message };
+      job.error = error.message;
+      if (error.message === "HTTP 429") queue.length = 0; // The limit is reached. Stop asking.
     }
+    save();
   }
 }
-await Promise.all(Array.from({ length: 4 }, worker));
+await Promise.all([worker(), worker()]);
+save();
 
-writeFileSync(output, JSON.stringify({ model, date: new Date().toISOString().slice(0, 10), repeats, answers }, null, 1) + "\n");
-const failed = answers.filter((a) => a.error);
+const failed = answers.filter((a) => !a.answer);
 console.log(`Saved ${answers.length} answers from ${model}. No answer: ${failed.length}`);
 if (failed.length) {
-  console.log([...new Set(failed.map((f) => f.error))].join(", "));
+  console.log([...new Set(failed.map((f) => f.error ?? "not asked yet"))].join(", "));
   process.exitCode = 1;
 }
