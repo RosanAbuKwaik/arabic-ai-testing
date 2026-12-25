@@ -4,10 +4,10 @@
   "private": true,
   "description": "Does the AI in an Arabic task app understand Palestinian dialect?",
   "type": "module",
-  "engines": { "node": ">=22" },
+  "engines": { "node": ">=22.9" },
   "scripts": {
     "test": "node --test",
-    "ask": "node src/ask.mjs",
+    "ask": "node --env-file-if-exists=.env src/ask.mjs",
     "report": "node src/report.mjs"
   }
 }
