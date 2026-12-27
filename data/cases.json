@@ -18,7 +18,7 @@
   {"id":"AI-17","group":"dialect time","input":"باص الرحلة الساعة ستة ونص الصبح","time":"06:30","priority":["important"],"has":["باص"]},
   {"id":"AI-18","group":"dialect time","input":"غدا عند دار سيدي الساعة تنتين الضهر","time":"14:00","priority":["important"],"has":["سيدي"],"note":"غدا here means lunch, not tomorrow"},
   {"id":"AI-19","group":"dialect time","input":"آخد الدوا الساعة سبعة ونص وخمسة المسا","time":"19:35","priority":["important"],"has":["دوا"]},
-  {"id":"AI-20","group":"dialect time","input":"أصحى أدرس الساعة أربعة الفجر","time":"04:00","priority":["important"],"has":["ادرس"]},
+  {"id":"AI-20","group":"dialect time","input":"أصحى أدرس الساعة أربعة الفجر","time":"04:00","priority":["important"],"has":["دراسة", "ادرس"]},
   {"id":"AI-21","group":"dialect priority","input":"هلق لازم أدفع فاتورة الكهربا","time":null,"priority":["urgent"],"has":["كهربا"]},
   {"id":"AI-22","group":"dialect priority","input":"هسا بدي أرد على الزبون","time":null,"priority":["urgent"],"has":["زبون"]},
   {"id":"AI-23","group":"dialect priority","input":"بعدين بشوف موضوع السيارة","time":null,"priority":["later"],"has":["سياره"]},

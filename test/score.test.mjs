@@ -77,7 +77,8 @@ test("asking and reporting work from start to end with a pretend model", async (
   assert.equal(seen.length, cases.length * 2);
   const report = readFileSync(env.REPORT, "utf8");
   const forgotten = cases.filter((c) => c.group === "dialect time").length;
-  assert.match(report, /\| standard \| 8 \| 16\/16 \(100%\)/);
-  assert.match(report, new RegExp(`\\| dialect time \\| ${forgotten} \\| 0/${forgotten * 2} \\(0%\\)`));
+  assert.match(report, /\| standard \| 8 \| 8\/8 \(100%\)/);
+  assert.match(report, new RegExp(`\\| dialect time \\| ${forgotten} \\| 0/${forgotten} \\(0%\\)`));
+  assert.match(report, new RegExp(`Repeated questions: ${cases.length}\\. Repeats with a different result: 0`));
   assert.ok(!readFileSync(env.OUTPUT, "utf8").includes("pretend"), "the key must not be saved");
 });

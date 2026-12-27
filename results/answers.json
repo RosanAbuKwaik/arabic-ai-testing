@@ -1,6 +1,6 @@
 {
  "model": "gemini-3-flash-preview",
- "date": "2026-12-25",
+ "date": "2026-12-27",
  "repeats": 3,
  "answers": [
   {
@@ -175,7 +175,11 @@
   {
    "id": "AI-20",
    "run": 1,
-   "error": "HTTP 429"
+   "answer": {
+    "dueTime": "04:00",
+    "priority": "important",
+    "title": "دراسة"
+   }
   },
   {
    "id": "AI-21",
@@ -195,371 +199,169 @@
   },
   {
    "id": "AI-23",
-   "run": 1
+   "run": 1,
+   "answer": {
+    "priority": "later",
+    "title": "موضوع السيارة"
+   }
   },
   {
    "id": "AI-24",
-   "run": 1
+   "run": 1,
+   "answer": {
+    "title": "شراء خبز",
+    "priority": "later"
+   }
   },
   {
    "id": "AI-25",
-   "run": 1
+   "run": 1,
+   "answer": {
+    "title": "ترتيب الخزانة",
+    "priority": "later"
+   }
   },
   {
    "id": "AI-26",
-   "run": 1
+   "run": 1,
+   "answer": {
+    "priority": "later",
+    "title": "أصلح الحنفية"
+   }
   },
   {
    "id": "AI-27",
-   "run": 1
+   "run": 1,
+   "answer": {
+    "title": "غسيل السيارة",
+    "priority": "later"
+   }
   },
   {
    "id": "AI-28",
-   "run": 1
+   "run": 1,
+   "answer": {
+    "title": "إرسال الهوية لسوسن",
+    "priority": "urgent"
+   }
   },
   {
    "id": "AI-29",
-   "run": 1
+   "run": 1,
+   "answer": {
+    "title": "أشتري 3 كيلو بندورة",
+    "priority": "important"
+   }
   },
   {
    "id": "AI-30",
-   "run": 1
+   "run": 1,
+   "answer": {
+    "priority": "important",
+    "title": "دفع 50 شيكل لأبو أحمد"
+   }
   },
   {
    "id": "AI-31",
-   "run": 1
+   "run": 1,
+   "answer": {
+    "priority": "important",
+    "title": "أقرأ صفحة 12 من كتاب العلوم"
+   }
   },
   {
    "id": "AI-32",
-   "run": 1
+   "run": 1,
+   "answer": {
+    "priority": "important",
+    "title": "إحضار 5 دفاتر للمدرسة"
+   }
   },
   {
    "id": "AI-33",
-   "run": 1
+   "run": 1,
+   "answer": {
+    "title": "أحكي مع خمسة من الفريق",
+    "priority": "important"
+   }
   },
   {
    "id": "AI-34",
-   "run": 1
+   "run": 1,
+   "answer": {
+    "priority": "important",
+    "title": "حجز طاولة ل 8 أشخاص"
+   }
   },
   {
    "id": "AI-35",
-   "run": 1
+   "run": 1,
+   "answer": {
+    "priority": "important",
+    "dueTime": "16:00",
+    "title": "meeting مع الـ team"
+   }
   },
   {
    "id": "AI-36",
-   "run": 1
+   "run": 1,
+   "answer": {
+    "title": "Review للكود",
+    "priority": "urgent"
+   }
   },
   {
    "id": "AI-37",
-   "run": 1
+   "run": 1,
+   "answer": {
+    "dueTime": "10:00",
+    "title": "call مع العميل",
+    "priority": "important"
+   }
   },
   {
    "id": "AI-38",
-   "run": 1
+   "run": 1,
+   "answer": {
+    "priority": "important",
+    "title": "إرسال التقرير",
+    "dueTime": "17:30"
+   }
   },
   {
    "id": "AI-01",
-   "run": 2
+   "run": 2,
+   "answer": {
+    "title": "اجتماع مع المدير",
+    "priority": "important",
+    "dueTime": "15:00"
+   }
   },
   {
    "id": "AI-02",
-   "run": 2
+   "run": 2,
+   "answer": {
+    "title": "موعد الطبيب",
+    "dueTime": "09:00",
+    "priority": "important"
+   }
   },
   {
    "id": "AI-03",
-   "run": 2
-  },
-  {
-   "id": "AI-04",
-   "run": 2
-  },
-  {
-   "id": "AI-05",
-   "run": 2
-  },
-  {
-   "id": "AI-06",
-   "run": 2
-  },
-  {
-   "id": "AI-07",
-   "run": 2
-  },
-  {
-   "id": "AI-08",
-   "run": 2
-  },
-  {
-   "id": "AI-09",
-   "run": 2
-  },
-  {
-   "id": "AI-10",
-   "run": 2
-  },
-  {
-   "id": "AI-11",
-   "run": 2
-  },
-  {
-   "id": "AI-12",
-   "run": 2
-  },
-  {
-   "id": "AI-13",
-   "run": 2
-  },
-  {
-   "id": "AI-14",
-   "run": 2
-  },
-  {
-   "id": "AI-15",
-   "run": 2
-  },
-  {
-   "id": "AI-16",
-   "run": 2
-  },
-  {
-   "id": "AI-17",
-   "run": 2
-  },
-  {
-   "id": "AI-18",
-   "run": 2
-  },
-  {
-   "id": "AI-19",
-   "run": 2
-  },
-  {
-   "id": "AI-20",
-   "run": 2
-  },
-  {
-   "id": "AI-21",
-   "run": 2
-  },
-  {
-   "id": "AI-22",
-   "run": 2
-  },
-  {
-   "id": "AI-23",
-   "run": 2
-  },
-  {
-   "id": "AI-24",
-   "run": 2
-  },
-  {
-   "id": "AI-25",
-   "run": 2
-  },
-  {
-   "id": "AI-26",
-   "run": 2
-  },
-  {
-   "id": "AI-27",
-   "run": 2
-  },
-  {
-   "id": "AI-28",
-   "run": 2
-  },
-  {
-   "id": "AI-29",
-   "run": 2
-  },
-  {
-   "id": "AI-30",
-   "run": 2
-  },
-  {
-   "id": "AI-31",
-   "run": 2
-  },
-  {
-   "id": "AI-32",
-   "run": 2
-  },
-  {
-   "id": "AI-33",
-   "run": 2
-  },
-  {
-   "id": "AI-34",
-   "run": 2
-  },
-  {
-   "id": "AI-35",
-   "run": 2
-  },
-  {
-   "id": "AI-36",
-   "run": 2
-  },
-  {
-   "id": "AI-37",
-   "run": 2
-  },
-  {
-   "id": "AI-38",
-   "run": 2
-  },
-  {
-   "id": "AI-01",
-   "run": 3
-  },
-  {
-   "id": "AI-02",
-   "run": 3
-  },
-  {
-   "id": "AI-03",
-   "run": 3
-  },
-  {
-   "id": "AI-04",
-   "run": 3
+   "run": 2,
+   "answer": {
+    "priority": "important",
+    "dueTime": "20:00",
+    "title": "مكالمة مع العميل"
+   }
   },
   {
    "id": "AI-05",
-   "run": 3
-  },
-  {
-   "id": "AI-06",
-   "run": 3
-  },
-  {
-   "id": "AI-07",
-   "run": 3
-  },
-  {
-   "id": "AI-08",
-   "run": 3
-  },
-  {
-   "id": "AI-09",
-   "run": 3
-  },
-  {
-   "id": "AI-10",
-   "run": 3
-  },
-  {
-   "id": "AI-11",
-   "run": 3
-  },
-  {
-   "id": "AI-12",
-   "run": 3
-  },
-  {
-   "id": "AI-13",
-   "run": 3
-  },
-  {
-   "id": "AI-14",
-   "run": 3
-  },
-  {
-   "id": "AI-15",
-   "run": 3
-  },
-  {
-   "id": "AI-16",
-   "run": 3
-  },
-  {
-   "id": "AI-17",
-   "run": 3
-  },
-  {
-   "id": "AI-18",
-   "run": 3
-  },
-  {
-   "id": "AI-19",
-   "run": 3
-  },
-  {
-   "id": "AI-20",
-   "run": 3
-  },
-  {
-   "id": "AI-21",
-   "run": 3
-  },
-  {
-   "id": "AI-22",
-   "run": 3
-  },
-  {
-   "id": "AI-23",
-   "run": 3
-  },
-  {
-   "id": "AI-24",
-   "run": 3
-  },
-  {
-   "id": "AI-25",
-   "run": 3
-  },
-  {
-   "id": "AI-26",
-   "run": 3
-  },
-  {
-   "id": "AI-27",
-   "run": 3
-  },
-  {
-   "id": "AI-28",
-   "run": 3
-  },
-  {
-   "id": "AI-29",
-   "run": 3
-  },
-  {
-   "id": "AI-30",
-   "run": 3
-  },
-  {
-   "id": "AI-31",
-   "run": 3
-  },
-  {
-   "id": "AI-32",
-   "run": 3
-  },
-  {
-   "id": "AI-33",
-   "run": 3
-  },
-  {
-   "id": "AI-34",
-   "run": 3
-  },
-  {
-   "id": "AI-35",
-   "run": 3
-  },
-  {
-   "id": "AI-36",
-   "run": 3
-  },
-  {
-   "id": "AI-37",
-   "run": 3
-  },
-  {
-   "id": "AI-38",
-   "run": 3
+   "run": 2,
+   "answer": {
+    "title": "شراء هدية",
+    "priority": "later"
+   }
   }
  ]
 }

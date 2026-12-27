@@ -2,7 +2,22 @@
 
 [Zakirni](https://github.com/RosanAbuKwaik/zakirni) is an Arabic task app. You type a sentence, and an AI model takes out the task, its priority and its time. The model's instructions are written in standard Arabic, but people type the way they speak. So I tested both.
 
-<!-- RESULTS: fill in after a complete round. Do not publish before that. -->
+## Results
+
+| Model | Fully right | Standard Arabic | Everything else |
+|---|---|---|---|
+| `gemini-3-flash-preview` (named in the app's code) | **37 of 38** | 8 of 8 | 29 of 30 |
+| `gemini-3.5-flash-lite` (for comparison) | **35 of 38** | 8 of 8 | 27 of 30 |
+
+I expected dialect to cause more trouble than it did. The app's model read «خمسة إلا تلت» as 16:40, and it did not mistake «3 كيلو» for a time.
+
+What went wrong:
+
+- **«غدا عند دار سيدي الساعة تنتين الضهر»**: I meant lunch (غدا). Both models read it as tomorrow (غداً), marked the task "later" and dropped the word from the title. Without vowel marks a person could read it both ways, so the app could ask.
+- **«الساعة سبعة ونص وخمسة المسا»**: this is 7:35. The smaller model answered 7:25, both times it was asked.
+- **«لما أفضى برتب الخزانة»**: "when I'm free". The smaller model did not mark it "later".
+
+Every answer: [app's model](results/report.md), [smaller model](results/report-gemini-3.5-flash-lite.md). Asked on 25 and 27 December 2026.
 
 ## What is tested
 
@@ -21,7 +36,7 @@ An answer is right only when the time, the priority and the task are all right.
 ## How it works
 
 - The test sends the same instructions, model and settings as [the app's code](https://github.com/RosanAbuKwaik/zakirni/blob/d1cf3db/supabase/functions/parse-task-input/index.ts).
-- The expected answers were written before the model was asked.
+- The expected answers were written before the model was asked. I corrected one afterwards: for AI-20 the check accepted only «أدرس», and the model wrote «دراسة», which is also right. Without that fix the app's model scores 36.
 - Spelling style is not a mistake: أ and ا count as the same letter.
 - If the model does not reply, the sentence is reported as unanswered, not as wrong.
 - The raw answers are saved in [`results/answers.json`](results/answers.json), so anyone can check the score.
@@ -41,7 +56,9 @@ To ask the model yourself, put `GEMINI_API_KEY=your-key` in a file called `.env`
 
 ## What it does not cover
 
-- The live app. The test calls the model directly, not through the app's server.
+- Whether the answers stay the same. The score uses one answer per sentence. The few repeats I had (4 and 30) gave the same result.
+- A large sample. 38 sentences show where to look, not an exact success rate.
+- The live app. The test calls the model directly, not through the app's server or the service it uses.
 - Speech. The sentences are typed, so mistakes in voice recognition are not included.
 - Other dialects.
 - The day. The app asks the model for a time but not a date, so «بكرا الساعة 3» keeps the hour and loses "tomorrow".
